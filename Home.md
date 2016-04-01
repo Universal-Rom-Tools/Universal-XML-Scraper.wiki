@@ -5,7 +5,7 @@ Ce logiciel vous permet de scraper vos ROMs a fin d'obtenir un fichier XML conte
 <img src="http://zupimages.net/up/16/09/n6mr.jpg" alt="" width="366" height="219" />
 <ul>
 	<li>Il est multilingue (Anglais/Français)</li>
-	<li>Il est compatible (pour le moment) avec la recalbox V4, la recalbox V3 et Emulationstation (forcement le xml de la V3 est identique à celui d'emulationstation d'origine ;) )</li>
+	<li>Il est compatible (pour le moment) avec la recalbox V4, la recalbox V3, Emulationstation et Hyperspin</li>
 	<li>Il va chercher ses infos sur <a href="http://www.screenscraper.fr/">www.screenscraper.fr</a> Une base de données en Français et en Anglais.</li>
 	<li>Il se veut simple d'utilisation ;)</li>
 </ul>
