@@ -9,27 +9,6 @@ Ce logiciel vous permet de scraper vos ROMs a fin d'obtenir un fichier XML conte
 	<li>Il va chercher ses infos sur <a href="http://www.screenscraper.fr/">www.screenscraper.fr</a> Une base de données en Français et en Anglais.</li>
 	<li>Il se veut simple d'utilisation ;)</li>
 </ul>
-<strong>Comment ça marche : </strong>
-
-1 - Telechargez la derniere version : [Universal XML Scraper](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/releases)  
-2 - Décompressez l'archive et lancez le fichier EXE.  
-3 - Dans le menu Fichier/Profil, choisissez un profil.  
-4 - Dans le menu Edition/Configuration, réglez vos chemins.  
-5 - Cliquez sur la flèche verte (qui était rouge avant :p )  
-6 - Et patientez...........  
-
-C'est finit, vous avez un beau fichier gamelist.xml sur votre recalbox ;)
-
-<strong>Problèmes potentiels :</strong>
-<ul>
-	<li>Il se peut que cela ne fonctionne pas bien si vous mettez le fichier exécutable dans un répertoire ou il n'aura pas les droits d'écritures (J'ai prévu des sécurité pour ça mais on ne sait jamais.)</li>
-	<li>Il se peut que votre anti-virus vous embête... Désactivez le (temporairement) ou donnez les droits d’exécution sur le fichier EXE.</li>
-	<li>Il se peut que ça ne marche pas.... Désolé, c'est encore une Beta ^^ contactez moi pour voir de quoi il retourne ;)</li>
-</ul>
-<strong>Exemple de chemin pour le repertoire NES d'une Recalbox V4 :</strong>
-
-<img src="http://zupimages.net/up/16/09/48d8.jpg" alt="" width="258" height="384" />
-
 
 __UDF utilisé__  
 [Extended Message Box](https://www.autoitscript.com/forum/topic/109096-extended-message-box-bugfix-version-9-aug-15/) par Melba23  
