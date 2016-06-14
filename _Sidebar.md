@@ -3,3 +3,4 @@
 
 **How-To**  
 [[Changer le type d'image téléchargée]]
+[[[TUTO] Créer un template pour le Mix Image]]
