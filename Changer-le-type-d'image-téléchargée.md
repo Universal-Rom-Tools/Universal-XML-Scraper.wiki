@@ -13,7 +13,7 @@ Dans le profil *[ScreenScraper-Recalbox v4]* les éléments pour les image sont 
 
 Pour changer le type d'image, la partie à changer est le troisième attribut de chaque ligne (les attributs étant séparé par des '|' )
 
-**Dans le profil par défaut, le logiciel télécharge donc, par ordre de priorité :**  
+## Dans le profil par défaut, le logiciel télécharge donc, par ordre de priorité :  
 
 1. medias/media_screenshot -> Les screenshots
 2. medias/media_boxs/media_boxs2d/media_box2d_fr -> S'il ne trouve pas de Screenshot, les box en 2D région France
@@ -22,7 +22,7 @@ Pour changer le type d'image, la partie à changer est le troisième attribut de
 
 Vous pouvez en ajouter et en retirer (pensez à bien refaire la numérotation des différents éléments)
 
-**Voici la liste des images que vous pouvez mettre :** 
+## Voici la liste des images que vous pouvez mettre :  
 
 * *medias/media_screenshot* -> Les screenshots
 * *medias/media_fanart* -> Les fanarts
