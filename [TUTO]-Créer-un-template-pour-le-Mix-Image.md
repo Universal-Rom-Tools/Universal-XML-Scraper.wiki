@@ -30,8 +30,8 @@ L'image doit cependant être dans une résolution de **800x200** avec dans la pa
 ## Fonctionnement des éléments d'image :  
 
 Ces éléments sont désigné **$MIX_IMGx_SOURCE_y** avec :  
-* x n° d'image
-* y n° de source
+* **x** n° d'image
+* **y** n° de source
 
 On peut donc avoir plusieurs source pour une image, pratique pour les images qui peuvent être en plusieurs langues par exemple et du coup pouvoir les choisir par priorité. (regardez l'exemple de création d'un template, vous comprendrez mieux ;) )
 
@@ -40,20 +40,38 @@ Ils contiennent plusieurs attributs, voici un exemple d'éléments que je vais d
 
 Il s'agit du 4eme élément (4eme image) et de la description de sa seconde source. (c'est donc qu'il y en a eu une première avant)
  
-* marqueeTEMP  
+* **marqueeTEMP**  
 Il s'agit de son nom temporaire c'est ainsi que sera nommé l'image téléchargé pour être mixée. Il faut qu'il soit différent entre tous les éléments et identique entre les différentes source d'un même éléments.  
-* path:image  
-cette attibut peut avoir 2 valeurs (pour le moment ;) ) qui sont path:image ou  fixe.  
+* **path:image**  
+cette attribut peut avoir 2 valeurs (pour le moment ;) ) qui sont _path:image_ ou  _fixe_.  
 Dans le premier cas il s'agit d'une image provenant du scrape, dans le deuxieme cas, il s'agit d'une image local que vous devrez nommer dans l'attributs suivant.   
-* medias/media_wheels/media_wheel_fr  
+* **medias/media_wheels/media_wheel_fr**  
 Cette attributs peut contenir 2 types valeurs :  
-Le type de media à récuperer (je vous renvois [ici](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/wiki/Changer-le-type-d'image-t%C3%A9l%C3%A9charg%C3%A9e#voici-la-liste-des-images-que-vous-pouvez-mettre-) pour les connaitre)
-* Ici le path:image ne sert à rien ^^  
-* sa taille sera de 200x200.  
-* Son coin en haut à gauche sera positionné en 50x150  
-* Son coin en haut à droite sera positionné en 170x138  
-* Son coin en bas à gauche sera positionné en 65x263  
-* Le 4eme coin n'est pas indiqué il sera calculé automatiquement comme d'habitude
+Le type de media à récupérer (je vous renvois [ici](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/wiki/Changer-le-type-d'image-t%C3%A9l%C3%A9charg%C3%A9e#voici-la-liste-des-images-que-vous-pouvez-mettre-) pour les connaitre)
+ou
+Le nom du fichier local si vous avez indiqué "_fixe_" dans l'attribut précédent  
+* **path:image**
+Pour le moment laissez toujours cette valeur.
+* Les élément suivant vont par groupe de 2:  
+
+**258|65** indique la taille de l'image (258 pixel de long sur 65 pixel de haut)  
+Il s'agit de valeur MAX. C'est a dire que votre image sera redimensionnée pour qu'aucune de ses dimension ne dépasse ces valeur tout en conservant son ratio. Si vous ne mettez rien, l'image sera dans sa taille d'origine.    
+
+**63|36** il s'agit de la position du coin en haut à gauche de l'image par rapport à l'image final. Le coin en haut à gauche de l'image sera donc à 63 pixel du bord gauche et 36 pixel du haut de l'image finale.  
+Il est possible d'indiquer des paramètre automatique pour ces attributs qui sont CENTER, LEFT, RIGHT, UP, et DOWN.  
+_CENTER_ centre l'image en horizontal ou en vertical (_CENTER|CENTER_ centrera dans les 2 sens)  
+_LEFT_ pour mettre l'image sur le bord gauche  
+_RIGHT_ pour le bord droit  
+_UP_ pour le bord supérieur  
+_DOWN_ pour le bord inférieure  
+
+* 4 derniers attributs sont optionnels, vous pouvez ne pas les mettre pour garder votre image avec son ratio et sa forme d'origine. Ils permettent de déformer l'image :  
+
+**246|32** Indique la position du coin en haut à droite de l'image  
+**68|90** Indique la position du coin en bas à gauche de l'image  
+Le 4eme coin n'est pas indiqué, il est calculé automatiquement à partir de la dimension de l'image.  
+
+Pour que ce soit plus simple à comprendre, regardez l'exemple ci dessous.
 
 # Création d'un Template de A à Z
 
