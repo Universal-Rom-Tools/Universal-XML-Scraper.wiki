@@ -25,13 +25,14 @@ puis _**Exécuter**_ sur la fenêtre d'avertissement de sécurité
 Les sous-dossiers et fichiers suivants sont créés automatiquement :
 * dossier "_/LanguageFiles_"
 * dossier "_/Ressources_"
+* dossier "_/Mix_"
 * fichier "_log.txt_"
 * fichier "_UXS-config.ini_"
 
 Ci-dessous le logiciel  ouvert et fonctionnel  
-![](http://zupimages.net/up/16/13/rnqi.jpg)
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Interface.jpg)
 
-3) Charger le profil correspondant à votre version de RECALBOX  
+3) Charger le profil correspondant à votre version de RECALBOX (ou gardé celui par defaut : **Screenscraper(Mix)-Recalbox V4**)  
 * menu "_Fichier_"
 * fonction "_Charger un profil_"
 * choisir le profil correspondant (dans l'exemple il s'agit de la V4)
@@ -40,34 +41,61 @@ Ci-dessous le logiciel  ouvert et fonctionnel
 ![](http://zupimages.net/up/16/13/9r59.jpg)
 
 4) Configurer les chemins  
-Dans l'exemple ci-dessous nous partirons sur le système GBA, les roms et le fichier gamelist sont stockés sur la RECALBOX dans le dossier dédié qui a été créé lors de l'installation.
+
+2 Possibilités s'offre à vous : 
+
+_Configuration Automatique_
+Vous avez une recalbox V4 standard avec vos roms sur la SD de celle-ci.
+Il vous suffit de sélectionner le système à scraper dans la liste
+* menu "_Edition_"
+* fonction "_Configuration Automatique_"
+les chemins se configureront tous seul.
+
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Menu%20configuration%20automatique.jpg)
+
+Si vous avez un message qui vous indique :  
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Erreur%20configuration%20automatique.jpg) 
+
+Vous pouvez modifier le chemin de la configuration automatique : 
+* menu "_Edition_"
+* fonction "_Configuration_"
+
+La fenêtre ci-dessous s'ouvre  
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Fentre%20de%20configuration.jpg)
+
+Dans la partie de droite (Conf. Auto.)
+Cliquez sur le bouton parcourir (...) pour indiquer le répertoire racine de vos systèmes contenant les Roms.
+Cela peut, par exemple, être une clé USB, un disque dur externe, un partage réseau, etc...
+Enregistrez et normalement vous devriez pouvoir avoir accès au menu de configuration automatique
+
+_Configuration Manuelle_
+
+Dans l'exemple ci-dessous nous partirons sur le système FBA, les roms et le fichier gamelist sont stockés sur la RECALBOX dans le dossier dédié qui a été créé lors de l'installation.
 Il faut adapter ces chemins à votre cas si vous êtes dans une configuration différente (stockage sur disque dur externe, clé USB, Nas...)
 * menu "_Edition_"
 * fonction "_Configuration_"
 
 La fenêtre ci-dessous s'ouvre  
-![](http://zupimages.net/up/16/13/0iav.jpg)
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Fentre%20de%20configuration.jpg)
 
 **a) Chemin des roms à scrapper**
 il faut entrer le chemin ou vous avez stocker vos roms au format .zip ou .7z  
 pour cela cliquer sur les `...` (3 petits points) en bout de ligne et pointer sur le dossier correspondant.  
-dans l'exemple : `\\RECALBOX\User data\roms\gba\`  
+dans l'exemple : `\\RECALBOX\share\roms\fba\`  
 **b) Chemin du fichier XML**
 il faut indiquer le chemin de votre fichier "_gamelist.xml_"  
-dans l'exemple : `\\RECALBOX\User data\roms\gba\gamelist.xml`  
+dans l'exemple : `\\RECALBOX\share\roms\fba\gamelist.xml`  
 **c) Chemin des roms dans le fichier XML**  
 ne rien toucher et laisser le chemin par défaut  
 dans l'exemple : `./`  
 **d) Chemin des images à télécharger**  
 il faut indiquer au logiciel où seront stockées les images qui seront rapatriées depuis le site screenscraper.fr  
-dans l'exemple : `\\RECALBOX\User data\roms\gba\downloaded_images\`  
+dans l'exemple : `\\RECALBOX\share\roms\fba\downloaded_images\`  
 **e) Chemin des images dans le fichier XML**  
 ne rien toucher et laisser le chemin par défaut  
 dans l'exemple : `./downloaded_images/`  
 
 Une fois les chemins correctement renseignés presser le bouton "Enregistrer"
-
-**ATTENTION : Si la flèche centrale n'est pas verte, c'est qu'un des chemins n'est pas accessible ou incorrect (vérifié notamment si les '/' de fin de répertoire sont bien présent.)**  
 
 # Utilisation
 
@@ -78,9 +106,8 @@ Cette opération se traduit par un écran noir à la place de l'écran de choix 
 **Ne pas passer à l'étape suivante si celle-ci n'est pas effectuée avec succès ; sinon les informations générées ne seront pas retranscrites sur la RECALBOX**  
 
 ### 1ère méthode : utiliser la fonction intégrée au logiciel  
-* menu "_SSH_"  
-* fonction "_Kill Emulationstation_"  
-![](http://zupimages.net/up/16/13/3rh8.jpg)
+* menu "_Commande SSH_"  
+* fonction "_Tuer Emulationstation_"  
 
 ### 2ème méthode : utiliser le logiciel PuTTY  
 
@@ -98,40 +125,41 @@ Dans la fenêtre noire qui s'est ouvert il va falloir taper le login et le mot d
 
 Si tout s'est déroulé correctement, l'écran de votre RECALBOX doit être noir et vous pouvez passez à l'étape suivante.
 
-2) Lancer le Scrape en cliquant sur la flèche verte  
+2) Lancer le Scrape en cliquant sur la flèche verte centrale  
 ![](http://zupimages.net/up/16/13/raj6.jpg)
 
-3) Choisir le système souhaité (dans l'exemple Game Boy Advance) puis presser le bouton "_Sélectionner_"  
+Ou Si vous souhaitez scraper l’intégralité de vos systèmes 
+* menu "_Edition_"
+* fonction "_Scraper tous les systèmes_"
+
+3) Normalement le logiciel reconnait le système choisi grâce au nom de son répertoire, si ce n'est pas le cas, Choisissez le système souhaité (dans l'exemple Game Boy Advance) puis presser le bouton "_Sélectionner_"  
 ![](http://zupimages.net/up/16/13/qojq.jpg)
 
 Le Scrape se lance et va se dérouler en deux étapes.
 
-**1ère étape : Calcul des HASH**  
-![](http://zupimages.net/up/16/13/b8pa.jpg)
-
+**1ère étape : Calcul du HASH et récupération des informations**  
 le _HASH_ est la référence commune entre vos ROM et le site [Screenscraper](http://www.screenscraper.fr)  
 * l'avantage c'est qu'aucune erreur n'est possible (1 Hash = 1 jeu)  
 * l'inconvénient est qu'il faut trouver des rom sets dont les roms sont connues par le site [Screenscraper](http://www.screenscraper.fr)   
 
-**2ème étape : Création du fichier XML (la gamelist)**  
-![](http://zupimages.net/up/16/13/ol12.jpg)
-
 Cette opération prend plus au moins de temps selon le nombre de roms à scraper, le débit de votre bande ADSL, votre connexion réseau, et la vitesse de votre support de stockage des roms.  
 
-A la fin de l'opération vous aurez le message suivant :  
-![](http://zupimages.net/up/16/13/f85g.jpg)
+**2ème étape : Fusion des informations**  
+Le logiciel Fusionne toutes les informations récupérées pour les mettre dans un seul fichier XML (la gamelist)  
 
-Dans l'exemple ci-dessus, le logiciel à scraper **687** roms sur les **1161** que contenait mon dossier
-cela signifie que pour les **687** roms j'aurais soit le descriptif + l'image ou un des deux éléments.
-pour les **474** autres le nom sera créé à la gamelist sans aucun autre renseignement
-durée de l'opération chez moi **1h 16m 46s**
+A la fin de l'opération vous aurez le message suivant :  
+![](https://raw.githubusercontent.com/Universal-Rom-Tools/Universal-XML-Scraper/master/Images/Bilan%20de%20scrape.jpg)
+
+Dans l'exemple ci-dessus, Le scrape a été annulé au bout de **7** Roms, le logiciel a bien trouvé **7** roms et les a ajoutées.
+cela signifie que pour les **7** roms j'aurais soit le descriptif + l'image ou un des deux éléments.
+durée moyenne par rom **2.037s**
+durée de l'opération chez moi **0h 0m 20s**
 
 4) Rebooter la RECALBOX
 
 ### 1ère méthode : utiliser la fonction intégrée au logiciel  
-* menu "_SSH_"  
-* fonction "_Reboot_"  
-![](http://zupimages.net/up/16/13/sa4i.jpg)
+* menu "_Commande SSH_"  
+* fonction "_Redemarrer_"  
 
 ### 2ème méthode : utiliser le logiciel PuTTY  
 dans la fenêtre noire taper la commande suivante après le # `reboot`  
