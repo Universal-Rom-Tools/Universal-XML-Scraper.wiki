@@ -1,5 +1,3 @@
-# [TUTO] Créer un template pour le Mix Image
-
 ## Contenu d'un template et fonctionnement général :  
 
 Un template doit contenir au moins 1 fichier :  
