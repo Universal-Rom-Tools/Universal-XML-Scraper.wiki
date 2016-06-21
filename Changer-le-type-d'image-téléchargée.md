@@ -20,6 +20,13 @@ Pour changer le type d'image, la partie à changer est le troisième attribut de
 3. medias/media_boxs/media_boxs2d/media_box2d_eu -> S'il ne trouve pas de box en 2D région France, les box en 2D région Europe
 4. etc...
 
+> Pour info : Petite modification, il est maintenant possible de mettre une seule et unique ligne avec %% à la place des 2 lettre du pays. il fera la conversion tous seul et prendra dans l'ordre (en fonction de la langue du logiciel) :   
+
+> `fr|eu|us|jp` pour le français.  
+> `us|eu|jp` pour l'anglais.  
+
+> Pas de fr pour l'anglais pour éviter des descriptions en français pour nos amis anglophones.
+
 Vous pouvez en ajouter et en retirer (pensez à bien refaire la numérotation des différents éléments)
 
 ## Voici la liste des images que vous pouvez mettre :  
@@ -42,21 +49,12 @@ Vous pouvez en ajouter et en retirer (pensez à bien refaire la numérotation de
 
 ### Le screenshot, puis les boîtiers 2D (réglage par défaut)
 `$ELEMENT_11 		= 'image|path:image|medias/media_screenshot|path:image'`  
-`$ELEMENT_12 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_fr|path:image'`  
-`$ELEMENT_13 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_eu|path:image'`  
-`$ELEMENT_14 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_us|path:image'`  
-`$ELEMENT_15 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_jp|path:image'`
+`$ELEMENT_12 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_%%|path:image'` 
 
 ### Les boîtiers 2D, puis le screenshot
-`$ELEMENT_11 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_fr|path:image'`  
-`$ELEMENT_12 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_eu|path:image'`  
-`$ELEMENT_13 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_us|path:image'`  
-`$ELEMENT_14 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_jp|path:image'`  
-`$ELEMENT_15 		= 'image|path:image|medias/media_screenshot|path:image'`  
+`$ELEMENT_11 		= 'image|path:image|medias/media_boxs/media_boxs2d/media_box2d_%%|path:image'`  
+`$ELEMENT_12 		= 'image|path:image|medias/media_screenshot|path:image'`  
 
 ### Les boîtiers 3D, puis le screenshot
-`$ELEMENT_11 		= 'image|path:image|medias/media_boxs/media_boxs3d/media_box3d_fr|path:image'`  
-`$ELEMENT_12 		= 'image|path:image|medias/media_boxs/media_boxs3d/media_box3d_eu|path:image'`  
-`$ELEMENT_13 		= 'image|path:image|medias/media_boxs/media_boxs3d/media_box3d_us|path:image'`  
-`$ELEMENT_14 		= 'image|path:image|medias/media_boxs/media_boxs3d/media_box3d_jp|path:image'`  
-`$ELEMENT_15 		= 'image|path:image|medias/media_screenshot|path:image'`  
+`$ELEMENT_11 		= 'image|path:image|medias/media_boxs/media_boxs3d/media_box3d_%%|path:image'`  
+`$ELEMENT_12 		= 'image|path:image|medias/media_screenshot|path:image'`  
