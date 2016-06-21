@@ -159,6 +159,13 @@ Bein rien... C'est pour ça qu'on va ajouter les 3 lignes suivantes:
 Maintenant, dans l'ordre : Je mets le marquee fixe, le marquee scrapé par dessus, s'il n'y en a pas : la wheel fr à la place, s'il n'y en a pas : la wheel eu, s'il n'y en a pas : la wheel us, s'il n'y en a pas : la wheel jp, et enfin s'il n'y en a pas, bein rien... Ce qui nous permettra de voir le marquee fixe... (on a bien fait de le mettre ^^)
 Sachant que chaque élément (sauf le marquee fixe) ne sera téléchargé QUE si celui d'avant n'a pas pu l’être.  
 
+> Pour info : Petite modification, il est maintenant possible de mettre une seule et unique ligne avec %% à la place des 2 lettre du pays. il fera la conversion tous seul et prendra dans l'ordre (en fonction de la langue du logiciel) :   
+
+> `fr|eu|us|jp` pour le français.  
+> `us|eu|jp` pour l'anglais.  
+
+> Pas de fr pour l'anglais pour éviter des descriptions en français pour nos amis anglophones.
+
 ### La troisième image, sera le fond de neige, comme pour le marquee fixe, les attributs sont très proches : 
 $MIX_IMG3_SOURCE_1	= 'screenfixeTEMP|fixe|neige.png|path:image|200|200|50|150|170|138|65|263'  
 Première source, du troisième élément  
