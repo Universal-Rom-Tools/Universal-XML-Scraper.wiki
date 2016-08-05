@@ -46,9 +46,13 @@ So there is a modification of Universal XML Scraper to take that in charge ;)
 Please Use the very [last version](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/releases) (after 1.4.0.0)
 (If not only 'genre' doesn't work ^^ But I don't know if there are no side effect :p )
 
-__UDF utilisé__  
+__UDF utilisés__  
 [Extended Message Box](https://www.autoitscript.com/forum/topic/109096-extended-message-box-bugfix-version-9-aug-15/) par Melba23  
 [Hash](https://www.autoitscript.com/forum/topic/95558-crc32-md4-md5-sha1-for-files/) par trancexx  
 [MultiLang](https://www.autoitscript.com/forum/topic/118495-multilangau3/) par BrettF  
 [Trim](https://www.autoitscript.com/forum/topic/14173-new-string-trim-functions/) par blitzer99  
 [XMLDomWrapper](https://www.autoitscript.com/forum/topic/19848-xml-dom-wrapper-com/) par eltorro  
+[zip](https://www.autoitscript.com/forum/topic/73425-zipau3-udf-in-pure-autoit/) par torels
+
+__Images__  
+L'image moon.png de la borne d'arcade provient du theme [robospin](http://forum.attractmode.org/index.php?topic=700.0) d'attract mode par omegaman
