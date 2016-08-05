@@ -19,7 +19,7 @@ The Zip file must contain :
 * **$MIX_IMG_NBIMG** : Number of element in the picture (I explain what is an element just after ;) )
 * **$MIX_IMGx_SOURCE_y** : Finally the Elements...
 
-All these "tags" aren't optionnal... If one or more missing it can crash you template (and make your computer burn in hell ^^)
+All these "tags" aren't optionnal... If one or more missing it can crash your template (and make your computer burn in hell ^^)
 
 *Elements part :*
 
@@ -48,8 +48,8 @@ It's the attribut who say to UXS what to do.. You can have several Type, this is
 * ***SystMAX*** : The same, but it maximize the size of the Media like GameMAX
 * ***Fixe*** : It take a "local" Media you put in your template (The filename of the media is in the 3rd Attribut)
 * ***FixeMAX*** : Again Resizing the Media Like GameMAX or SystMAX
-* ***Trans*** : It apply a transparancy to the Picture Element just before this one. The Format is : *Trans:0.85* (0 is totally transparent, 1 is Full opacity)
-* ***Fus*** : It merge the last 2 Picture Elements. Why ? Instead of apply a transparancy to 2 successiv elements, you can merge them and apply the transparency. It works too with the *Cut* attribut.
+* ***Trans*** : It apply a transparancy to the Picture Element just before this one. The Format is : *Trans:0.85* (0 is totaly transparent, 1 is Full opacity)
+* ***Fus*** : It merge the last 2 Picture Elements. Why ? Instead of apply a transparency to 2 successiv elements, you can merge them and apply the transparency. It works too with the *Cut* attribut.
 * **cut** : It cut a hole in the Picture Element just before this one. (The size and position of the hole is precised after ;) )
 
 This is all the type you can use. Take care of the Elements Order. It define the Z-Order of your final picture and the Function Type work with the Elements just Before.
@@ -57,19 +57,19 @@ This is all the type you can use. Take care of the Elements Order. It define the
 
 * **Attribut 3 :** The Path
 
-This where you put what you want ^^
-For a *Fixe* Element, simply put the filename of the Local Picture (present in your zipfile)
-For a Scraped Element, this is the list of what you can have [WEBAPI From Screenscraper](http://www.screenscraper.fr/webapi.php)
-For Game you found them in the **jeuInfos.php** Part. And the format is like *medias/media_boxs/media_boxs3d/media_box3d_eu*
-For Syst you found them in the **systemesListe.php** Part. And the format is like *medias/media_photos/media_photo_eu*
+This where you put what you want ^^  
+For a *Fixe* Element, simply put the filename of the Local Picture (present in your zipfile)  
+For a Scraped Element, this is the list of what you can have [WEBAPI From Screenscraper](http://www.screenscraper.fr/webapi.php)  
+For Game you found them in the **jeuInfos.php** Part. And the format is like *medias/media_boxs/media_boxs3d/media_box3d_eu*  
+For Syst you found them in the **systemesListe.php** Part. And the format is like *medias/media_photos/media_photo_eu*  
 
 When you have differentes country Available (Like fr/eu/us/jp) You can put a %% instead like 
-*medias/media_boxs/media_boxs3d/media_box3d_***%%**
-It use the language configuration of UXS to catch the good one with priority.
-Exemple : In English the priority list is : *us|origine|eu|es|fr|de|pt|jp|xx*
-So if he can't found a US Media, he try a ORIGINE Media, and a EU Media, and so on...
+*medias/media_boxs/media_boxs3d/media_box3d_***%%**  
+It use the language configuration of UXS to catch the good one with priority.  
+Exemple : In English the priority list is : *us|origine|eu|es|fr|de|pt|jp|xx*  
+So if he can't found a US Media, he try a ORIGINE Media, and a EU Media, and so on...  
 
-If you Use a Fonction Element, you can let this Empty
+If you Use a Fonction Element, you can let this Empty  
 
 * **Attribut 4 :** The path:image
 
@@ -78,42 +78,42 @@ This one is really easy ;) NEVER CHANGE IT ^^ it's always **path:image**
 * **Attribut 5 and 6 :** The Size
 
 The size Is 2 Thing : The size the media will be downloaded and the size the media have in your Mix.
-Attribut 5 is the width and 6 is the height.
-It can be :
-A *Statique value* like 100 who mean 100Pix
-A *Relative Value* like %0.5 who mean 50% of the final Picture. (Exemple you Final picture is in *800x600*, the Element is in *%0.5|%0.5* so it will be in *400x300*)
-A *Empty value* like... Bah Like nothing ^^ it's empty :p
+Attribut 5 is the width and 6 is the height.  
+It can be :  
+A *Statique value* like 100 who mean 100Pix  
+A *Relative Value* like %0.5 who mean 50% of the final Picture. (Exemple you Final picture is in *800x600*, the Element is in *%0.5|%0.5* so it will be in *400x300*)  
+A *Empty value* like... Bah Like nothing ^^ it's empty :p  
 The Empty value can do 2 things : 
-If both are empty, it download the picture in his original size (so it's depending of the media). It can be usefull if you deforme the media (see after how) to keep the best quality.
-If just one is missing, it adjust the second one to keep the ratio. (Exemple, the original size is *800x600*, The Element is *|300* so the image size will be *400x300*)
-If you use Relative value and empty value take care of your Math ;) 
+If both are empty, it download the picture in his original size (so it's depending of the media). It can be usefull if you deforme the media (see after how) to keep the best quality.  
+If just one is missing, it adjust the second one to keep the ratio. (Exemple, the original size is *800x600*, The Element is *|300* so the image size will be *400x300*)  
+If you use Relative value and empty value take care of your Math ;)   
 
 * **Attribut 7 and 8 :** The upper left corner position
 
-It define the first position of the Element. The upper left corner of your media.
-Attribut 7 is the X position and 8 is the Y position.
-It can be :
-A *Statique value* like 100 who mean 100Pix from the upper left corner of your final picture.
-A *Relative Value* like %0.5 who mean 50% of the final Picture so the center.
-For the Attribut 7 it can be :
-*CENTER* who calculate with the image dimension to be in the center of the final picture
-*LEFT* to be on the left of the final picture
-*RIGHT* to be on the right of the final picture
-For the Attribut 8 it can be
-*CENTER* who calculate with the image dimension to be in the center of the final picture
-*UP* to be on the top of the final picture
-*DOWN* to be on the bottom of the final picture
+It define the first position of the Element. The upper left corner of your media.  
+Attribut 7 is the X position and 8 is the Y position.  
+It can be :  
+A *Statique value* like 100 who mean 100Pix from the upper left corner of your final picture.  
+A *Relative Value* like %0.5 who mean 50% of the final Picture so the center.  
+For the Attribut 7 it can be :  
+*CENTER* who calculate with the image dimension to be in the center of the final picture  
+*LEFT* to be on the left of the final picture  
+*RIGHT* to be on the right of the final picture  
+For the Attribut 8 it can be  
+*CENTER* who calculate with the image dimension to be in the center of the final picture  
+*UP* to be on the top of the final picture  
+*DOWN* to be on the bottom of the final picture  
 
 * **Attribut 9 and 10 :** The upper right corner position
 
-These attribut are optionnal. If you put nothing here, it use the Size of the Media to calculate the position.
-But if you want to deforme the media (like a picture un diagonal) you can put information here.
-They are the same as the 7 and 8 Attributs
+These attribut are optionnal. If you put nothing here, it use the Size of the Media to calculate the position.  
+But if you want to deforme the media (like a picture un diagonal) you can put information here.  
+They are the same as the 7 and 8 Attributs  
 
-There also an option here.
-If you put *ROTATION* in the 9th attribut, you can do a rotation to you picture.
-You put the type of rotation in the 10th attribut :
-Type of rotation and flip:
+There also an option here.  
+If you put *ROTATION* in the 9th attribut, you can do a rotation to you picture.  
+You put the type of rotation in the 10th attribut :  
+Type of rotation and flip:  
     0 - No rotation and no flipping (A 180-degree rotation, a horizontal flip and then a vertical flip)
     1 - A 90-degree rotation without flipping (A 270-degree rotation, a horizontal flip and then a vertical flip)
     2 - A 180-degree rotation without flipping (No rotation, a horizontal flip followed by a vertical flip)
