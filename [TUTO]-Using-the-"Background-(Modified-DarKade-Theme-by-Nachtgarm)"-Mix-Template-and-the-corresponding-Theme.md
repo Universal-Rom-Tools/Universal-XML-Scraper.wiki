@@ -6,6 +6,10 @@ With these functions you can generate a Background for each Game.
 
 In the MIX Template selection Menu, select **Background (Modified DarKade-Theme by Nachtgarm)**   
 In the Configuration Menu put your Width and Height screen resolution (like 1280x1024)
+And select PNG as extension file
+
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/Fentre%20de%20configuration.jpg)
+
 
 Scrape your game (don't forget to kill Emulationstation before ;) )  
 
