@@ -128,3 +128,5 @@ Type of rotation and flip:
 Exactly the same as the 9th and 10th attribut except for the rotation.
 
 And voila ^^
+
+Here are some [Exemple](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/wiki/%5BEXEMPLE%5D-Some-Element-Line-and-the-result)
