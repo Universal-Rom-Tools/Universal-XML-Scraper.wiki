@@ -114,14 +114,14 @@ There also an option here.
 If you put *ROTATION* in the 9th attribut, you can do a rotation to you picture.  
 You put the type of rotation in the 10th attribut :  
 Type of rotation and flip:  
-    0 - No rotation and no flipping (A 180-degree rotation, a horizontal flip and then a vertical flip)
-    1 - A 90-degree rotation without flipping (A 270-degree rotation, a horizontal flip and then a vertical flip)
-    2 - A 180-degree rotation without flipping (No rotation, a horizontal flip followed by a vertical flip)
-    3 - A 270-degree rotation without flipping (A 90-degree rotation, a horizontal flip and then a vertical flip)
-    4 - No rotation and a horizontal flip (A 180-degree rotation followed by a vertical flip)
-    5 - A 90-degree rotation followed by a horizontal flip (A 270-degree rotation followed by a vertical flip)
-    6 - A 180-degree rotation followed by a horizontal flip (No rotation and a vertical flip)
-    7 - A 270-degree rotation followed by a horizontal flip (A 90-degree rotation followed by a vertical flip)
+    0 - No rotation and no flipping (A 180-degree rotation, a horizontal flip and then a vertical flip)  
+    1 - A 90-degree rotation without flipping (A 270-degree rotation, a horizontal flip and then a vertical flip)  
+    2 - A 180-degree rotation without flipping (No rotation, a horizontal flip followed by a vertical flip)  
+    3 - A 270-degree rotation without flipping (A 90-degree rotation, a horizontal flip and then a vertical flip)  
+    4 - No rotation and a horizontal flip (A 180-degree rotation followed by a vertical flip)  
+    5 - A 90-degree rotation followed by a horizontal flip (A 270-degree rotation followed by a vertical flip)  
+    6 - A 180-degree rotation followed by a horizontal flip (No rotation and a vertical flip)  
+    7 - A 270-degree rotation followed by a horizontal flip (A 90-degree rotation followed by a vertical flip)  
 
 * **Attribut 11 and 12 :** The downer left corner position
 
