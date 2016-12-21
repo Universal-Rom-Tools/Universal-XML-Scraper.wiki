@@ -10,7 +10,7 @@ This is the description of all information needed to make a good MIX Template.
 
 The zip filename **must** be the same as the name you give to your template (in _config.xml_) it's important
 
-All information and file must be at the "root" position in a zip file like this : 
+All information and file must be at the "root" position in a zip file like this :  
 
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/1-Zip%20Structure.jpg)
 
@@ -31,7 +31,7 @@ An exemple of what is "generated" by UXS if no media were found
 
 **The file need to be in 400x200**
 
-It can be "empty" like this : 
+It can be "empty" like this :  
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/2-Empty_exemple.jpg)
 
 ## Full_exemple.jpg
@@ -40,7 +40,7 @@ An exemple with all the media founded
 
 **The file need to be in 400x200**
 
-like this : 
+like this :  
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/3-Full_exemple.jpg)
 
 ## Other image files
@@ -257,65 +257,65 @@ Exemple :
 
 # EXEMPLE
 
- 1- Screenshot in the Center Up part :  
+## Screenshot in the Center Up part :  
 
 Coming from the Game API, The screenshot take 90% width and 85% height of the finale picture.  
 Position is CENTER / UP and it's maximized to keep the ratio.  
 
->\<Element>
->\<Name>screenTEMP\</Name>
->\<Source_Type>XML_Value\</Source_Type>
->\<source_Origin>Game\</source_Origin>
->\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>
->\<Target_Width>%0.9\</Target_Width>
->\<Target_Height>%0.85\</Target_Height>
->\<Target_TopLeftX>CENTER\</Target_TopLeftX> 
->\<Target_TopLeftY>UP\</Target_TopLeftY> 
->\<Target_Maximize>Yes\</Target_Maximize> 
->\</Element>
+>\<Element>  
+>\<Name>screenTEMP\</Name>  
+>\<Source_Type>XML_Value\</Source_Type>  
+>\<source_Origin>Game\</source_Origin>  
+>\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>  
+>\<Target_Width>%0.9\</Target_Width>  
+>\<Target_Height>%0.85\</Target_Height>  
+>\<Target_TopLeftX>CENTER\</Target_TopLeftX>  
+>\<Target_TopLeftY>UP\</Target_TopLeftY>  
+>\<Target_Maximize>Yes\</Target_Maximize>  
+>\</Element>  
 
-It's this screenshot : 
+It's this screenshot :  
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/4-Screenshot_exemple.png)
 
- 2- Snow background when no screenshot found.
+## Snow background when no screenshot found.
 
 It's one method, I put the "snow" effect first, and add over it the screenshot.  
 I also can change the order and put the same name to both Element. So when Screenshot not found, it put the "snow" effect.  
 
 Both are deformed to match the TV Screen.  
 
->\<Element>
->\<Name>screenfixeTEMP\</Name>
->\<Source_Type>Fixe_Value\</Source_Type>
->\<Source_Value>neige.png\</Source_Value>
->\<Target_Width>%0.588\</Target_Width>
->\<Target_Height>%0.500\</Target_Height>
->\<Target_TopLeftX>%0.147\</Target_TopLeftX> 
->\<Target_TopLeftY>%0.375\</Target_TopLeftY> 
->\<Target_TopRightX>%0.5\</Target_TopRightX> 
->\<Target_TopRightY>%0.345\</Target_TopRightY> 
->\<Target_BottomLeftX>%0.191\</Target_BottomLeftX> 
->\<Target_BottomLeftY>%0.658\</Target_BottomLeftY> 
->\</Element>
->\<Element>
->\<Name>screenTEMP\</Name>
->\<Source_Type>XML_Value\</Source_Type>
->\<source_Origin>Game\</source_Origin>
->\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>
->\<Target_Width>%0.588\</Target_Width>
->\<Target_Height>%0.500\</Target_Height>
->\<Target_TopLeftX>%0.147\</Target_TopLeftX> 
->\<Target_TopLeftY>%0.375\</Target_TopLeftY> 
->\<Target_TopRightX>%0.5\</Target_TopRightX> 
->\<Target_TopRightY>%0.345\</Target_TopRightY> 
->\<Target_BottomLeftX>%0.191\</Target_BottomLeftX> 
->\<Target_BottomLeftY>%0.658\</Target_BottomLeftY>
->\</Element>
+>\<Element>  
+>\<Name>screenfixeTEMP\</Name>  
+>\<Source_Type>Fixe_Value\</Source_Type>  
+>\<Source_Value>neige.png\</Source_Value>  
+>\<Target_Width>%0.588\</Target_Width>  
+>\<Target_Height>%0.500\</Target_Height>  
+>\<Target_TopLeftX>%0.147\</Target_TopLeftX>  
+>\<Target_TopLeftY>%0.375\</Target_TopLeftY>  
+>\<Target_TopRightX>%0.5\</Target_TopRightX>  
+>\<Target_TopRightY>%0.345\</Target_TopRightY>  
+>\<Target_BottomLeftX>%0.191\</Target_BottomLeftX>  
+>\<Target_BottomLeftY>%0.658\</Target_BottomLeftY>  
+>\</Element>  
+>\<Element>  
+>\<Name>screenTEMP\</Name>  
+>\<Source_Type>XML_Value\</Source_Type>  
+>\<source_Origin>Game\</source_Origin>  
+>\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>  
+>\<Target_Width>%0.588\</Target_Width>  
+>\<Target_Height>%0.500\</Target_Height>  
+>\<Target_TopLeftX>%0.147\</Target_TopLeftX>  
+>\<Target_TopLeftY>%0.375\</Target_TopLeftY>  
+>\<Target_TopRightX>%0.5\</Target_TopRightX>  
+>\<Target_TopRightY>%0.345\</Target_TopRightY>  
+>\<Target_BottomLeftX>%0.191\</Target_BottomLeftX>  
+>\<Target_BottomLeftY>%0.658\</Target_BottomLeftY>  
+>\</Element>  
 
-This is with no screenshot : 
+This is with no screenshot :  
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/5-Snow_exemple.png)
 
-This is with the screenshot : 
+This is with the screenshot :  
 ![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/6-Snow_exemple.png)
 
 ***
