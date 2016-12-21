@@ -116,7 +116,7 @@ I use pngquant, but if you want you can try "other" compressor or post traitment
 Don't touch these nodes ;) I need it to "read" more efficiently the API Request return ;)  
 (But I need them)   
 
-### Elements
+## Elements
 
 Elements are the structured part for each images or GDI_Function.  
 1 Element node by image or function.  
@@ -125,11 +125,11 @@ So ordering your "lyer" is important.
 
 The same for GDI_Function, They (when needed) act on the "last" elements.  
 
-#### The structure 
+### The structure  
 
 All element can "accept" some node. This is the list : 
 
-* _**Name**_
+#### Name  
 
 The Element name. Easy... But, it have an other function. You can do "fallback" with it.
 If 2 elements have the same name, the second one is used only if the first one don't work.
@@ -144,15 +144,15 @@ It works with 2, 3, or more fallback...
 
 FYI : I always name them with "TEMP" but it's just me... It's not needed ;)
 
-* _**Source_Type**_
+#### Source_Type  
 
 The Source to use.  
 It can be :  
-1. _**Fixe_Value**_ : simply a predefined picture you put in the Template ZIP.  
-2. _**XML_Value**_ : a dynamique picture comming from the scrape  
-3. _**GDI_Function**_ : a function (see Source_Function part)  
+ 1- _**Fixe_Value**_ : simply a predefined picture you put in the Template ZIP.  
+ 2- _**XML_Value**_ : a dynamique picture comming from the scrape  
+ 3- _**GDI_Function**_ : a function (see Source_Function part)  
 
-* _**Source_Function**_  
+#### Source_Function  
 
 This is some function you can use :  
  1- _**Transparency**_ : put an alpha transparancy on the last Element (Source_Value = 0 to 1, where 0 is total transparancy, 1 is total opacity)  
@@ -185,43 +185,43 @@ This is some function you can use :
 >\<Source_Function>Merge\</Source_Function>  
 >\</Element>  
 
-* _**source_Origin**_  
+#### source_Origin  
 
 Define from wich API request media came from.  
  1- _**Game**_ : Media are from the game (Screenshot, 2D Box,....)  
  2- _**System**_ : Media are from the system (Console picture, Controler, Bezel, Wheels, ...)  
 
-* _**Source_Value**_  
+#### Source_Value  
 
 Depend on Source_Type :  
  1- _**GDI_Function**_ : Depend on Function (Exemple : Transparency Value)  
  2- _**Fixe_Value**_ : The filename picture stored in the ZIP file  
  3- _**XML_Value**_ : Xpath from the API request XML (See the XML Xpath chapter)  
 
-* _**Target_Width**_ and _**Target_Height**_
+#### Target_Width and Target_Height
 
 Width and height of the downloaded media.  
 It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
 
-* _**Target_OriginX**_ and _**Target_OriginY**_ [Optional]
+#### Target_OriginX and Target_OriginY [Optional]
 
 Move the "origin" point for the media position.  
 Default value is 0x0 meening the top left corner.  
 It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
 
-* _**Target_TopLeftX**_ and _**Target_TopLeftY**_
+#### Target_TopLeftX and Target_TopLeftY
 
 Top Left corner ajusted with Target_Origin if needed.  
 It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
 You can use "predefined" value like _LEFT_, _RIGHT_, _UP_, _DOWN_, or _CENTER_.  
 
-* _**Target_TopRightX**_, _**Target_TopRightY**_, _**Target_BottomLeftX**_ and _**Target_BottomLeftY**_ [Optional]
+#### Target_TopRightX, Target_TopRightY, Target_BottomLeftX and Target_BottomLeftY [Optional]
 
 If you want to transform the "shape" of the media, you can precise the top right and bottom left corner position.  
 It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
 You can use "predefined" value like _LEFT_, _RIGHT_, _UP_, _DOWN_, or _CENTER_.  
 
-* _**Target_Maximize**_ [Optional]
+#### Target_Maximize [Optional]
 
 Resize the picture to match the _Target_Width_ and _Target_Height_ without changing the ratio.  
 So it can be smaller in one way but maximized in the other way. (Never bigger)
@@ -244,12 +244,25 @@ Some of the media :
 * _**Wheels**_ : Data/jeu/medias/media_wheels/media_wheel_%COUNTRY%  
 * _**Wheels Carbon**_ : Data/jeu/medias/media_wheelscarbon/media_wheelcarbon_%COUNTRY%  
 * _**Wheels Steel**_ : Data/jeu/medias/media_wheelssteel/media_wheelsteel_%COUNTRY%  
+* And lot's more...  
 
 The **%COUNTRY%** tag meen : "Rom country" with fallback. Exemple : If you have a japan rom, it try to take the japan media first. If not possible, it fallback on your "language" selection (you can configure it in "General Option" )  
 But if you want to fixe it, you can.  
 Exemple :  
 >Data/jeu/medias/media_supports/media_supports2d/media_support2d_jp  
 >Data/jeu/medias/media_boxs/media_boxs3d/media_box3d_us  
+
+#### System Media
+
+* _**Monochrome logo**_ : Data/systeme/medias/media_logosmonochrome/media_logomonochrome_%COUNTRY%  
+* _**Wheels**_ : Data/systeme/medias/media_wheels/media_wheel_%COUNTRY%  
+* _**Wheels Carbon**_ : Data/systeme/medias/media_wheelscarbon/media_wheelcarbon_%COUNTRY%  
+* _**Wheels Steel**_ : Data/systeme/medias/media_wheelssteel/media_wheelsteel_%COUNTRY%  
+* _**Empty Wheels Carbon**_ : Data/systeme/medias/media_wheelcarbonvierge  
+* _**Empty Wheels Steel**_ : Data/systeme/medias/media_wheelsteelvierge  
+* _**System photo**_ : Data/systeme/medias/media_photos/media_photo_%COUNTRY%  
+* _**controler photo**_ : Data/systeme/medias/media_controleur/media_controleur_%COUNTRY%  
+* And lot's more...  
 
 
 ***
