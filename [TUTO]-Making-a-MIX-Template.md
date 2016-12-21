@@ -12,7 +12,7 @@ The zip filename **must** be the same as the name you give to your template (in 
 
 All information and file must be at the "root" position in a zip file like this : 
 
-PIC 1-Zip Structure
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/1-Zip%20Structure.jpg)
 
 The minimum file needed are : 
 * config.xml
@@ -32,7 +32,7 @@ An exemple of what is "generated" by UXS if no media were found
 **The file need to be in 400x200**
 
 It can be "empty" like this : 
-PIC 2-Empty_exemple.jpg
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/2-Empty_exemple.jpg)
 
 ## Full_exemple.jpg
 
@@ -41,7 +41,7 @@ An exemple with all the media founded
 **The file need to be in 400x200**
 
 like this : 
-PIC 3-Full_exemple.jpg
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/3-Full_exemple.jpg)
 
 ## Other image files
 
@@ -275,7 +275,7 @@ Position is CENTER / UP and it's maximized to keep the ratio.
 >\</Element>
 
 It's this screenshot : 
-PIC 4-Screenshot exemple.png
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/4-Screenshot_exemple.png)
 
  2- Snow background when no screenshot found.
 
@@ -313,10 +313,10 @@ Both are deformed to match the TV Screen.
 >\</Element>
 
 This is with no screenshot : 
-PIC 5-Snow_exemple.png
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/5-Snow_exemple.png)
 
 This is with the screenshot : 
-PIC 6-Snow_exemple.png
+![](https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/raw/master/Images/WIKI/%5BTUTO%5D%20Making%20a%20MIX%20Template/6-Snow_exemple.png)
 
 ***
 
