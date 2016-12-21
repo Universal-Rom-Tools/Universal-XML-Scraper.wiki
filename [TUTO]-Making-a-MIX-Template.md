@@ -155,7 +155,7 @@ It can be :
 * _**Source_Function**_  
 
 This is some function you can use :  
- 1. _**Transparency**_ : put an alpha transparancy on the last Element (Source_Value = 0 to 1, where 0 is total transparancy, 1 is total opacity)  
+ 1- _**Transparency**_ : put an alpha transparancy on the last Element (Source_Value = 0 to 1, where 0 is total transparancy, 1 is total opacity)  
 
 >\<Element>  
 >\<Name>TransTEMP\</Name>  
@@ -164,10 +164,10 @@ This is some function you can use :
 >\<Source_Value>0.25\</Source_Value>  
 >\</Element>  
 
- 2. _**TransparencyZone**_ : put an alpha transparancy zone on the last Element (Source_Value = 0 to 1, where 0 is total transparancy, 1 is total opacity and Zone defined by : Target_Width, Target_Height, Target_TopLeftX, Target_TopLeftY)  
+ 2- _**TransparencyZone**_ : put an alpha transparancy zone on the last Element (Source_Value = 0 to 1, where 0 is total transparancy, 1 is total opacity and Zone defined by : Target_Width, Target_Height, Target_TopLeftX, Target_TopLeftY)  
 
 >\<Element>  
->\<Name>FusionCutTEMP\</Name>  
+>\<Name>TransZoneTEMP\</Name>  
 >\<Source_Type>GDI_Function\</Source_Type>  
 >\<Source_Function>TransparencyZone\</Source_Function>  
 >\<Source_Value>0.50\</Source_Value>  
@@ -177,18 +177,83 @@ This is some function you can use :
 >\<Target_TopLeftY>%0.22\</Target_TopLeftY>  
 >\</Element>  
 
+ 3- _**Merge**_ : Merge the 2 last Elements. Exemple if you want to put transparancyZone on 2 (or more) Elements at the same time.   
+
+>\<Element>  
+>\<Name>fanartFusTEMP\</Name>  
+>\<Source_Type>GDI_Function\</Source_Type>  
+>\<Source_Function>Merge\</Source_Function>  
+>\</Element>  
+
+* _**source_Origin**_  
+
+Define from wich API request media came from.  
+ 1- _**Game**_ : Media are from the game (Screenshot, 2D Box,....)  
+ 2- _**System**_ : Media are from the system (Console picture, Controler, Bezel, Wheels, ...)  
+
+* _**Source_Value**_  
+
+Depend on Source_Type :  
+ 1- _**GDI_Function**_ : Depend on Function (Exemple : Transparency Value)  
+ 2- _**Fixe_Value**_ : The filename picture stored in the ZIP file  
+ 3- _**XML_Value**_ : Xpath from the API request XML (See the XML Xpath chapter)  
+
+* _**Target_Width**_ and _**Target_Height**_
+
+Width and height of the downloaded media.  
+It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
+
+* _**Target_OriginX**_ and _**Target_OriginY**_ [Optional]
+
+Move the "origin" point for the media position.  
+Default value is 0x0 meening the top left corner.  
+It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
+
+* _**Target_TopLeftX**_ and _**Target_TopLeftY**_
+
+Top Left corner ajusted with Target_Origin if needed.  
+It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
+You can use "predefined" value like _LEFT_, _RIGHT_, _UP_, _DOWN_, or _CENTER_.  
+
+* _**Target_TopRightX**_, _**Target_TopRightY**_, _**Target_BottomLeftX**_ and _**Target_BottomLeftY**_ [Optional]
+
+If you want to transform the "shape" of the media, you can precise the top right and bottom left corner position.  
+It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
+You can use "predefined" value like _LEFT_, _RIGHT_, _UP_, _DOWN_, or _CENTER_.  
+
+* _**Target_Maximize**_ [Optional]
+
+Resize the picture to match the _Target_Width_ and _Target_Height_ without changing the ratio.  
+So it can be smaller in one way but maximized in the other way. (Never bigger)
+
+### XML Xpath
+
+You can choose from a lot's of possible media comming from [Screenscraper Web API](http://www.screenscraper.fr/webapi.php) 
+
+Some of the media : 
+
+#### Game Media
+
+* _**Screenshot**_ : Data/jeu/medias/media_screenshot  
+* _**2D Box**_ : Data/jeu/medias/media_boxs/media_boxs2d/media_box2d_%COUNTRY%  
+* _**3D Box**_ : Data/jeu/medias/media_boxs/media_boxs3d/media_box3d_%COUNTRY%  
+* _**Texture Box**_ : Data/jeu/medias/media_boxs/media_boxstexture/media_boxtexture_%COUNTRY%  
+* _**2D Support**_ : Data/jeu/medias/media_supports/media_supports2d/media_support2d_%COUNTRY%  
+* _**Texture Support**_ : Data/jeu/medias/media_supports/media_supportstexture/media_supporttexture_%COUNTRY%  
+* _**Fanart**_ : Data/jeu/medias/media_fanart  
+* _**Wheels**_ : Data/jeu/medias/media_wheels/media_wheel_%COUNTRY%  
+* _**Wheels Carbon**_ : Data/jeu/medias/media_wheelscarbon/media_wheelcarbon_%COUNTRY%  
+* _**Wheels Steel**_ : Data/jeu/medias/media_wheelssteel/media_wheelsteel_%COUNTRY%  
+
+The **%COUNTRY%** tag meen : "Rom country" with fallback. Exemple : If you have a japan rom, it try to take the japan media first. If not possible, it fallback on your "language" selection (you can configure it in "General Option" )  
+But if you want to fixe it, you can.  
+Exemple :  
+>Data/jeu/medias/media_supports/media_supports2d/media_support2d_jp  
+>Data/jeu/medias/media_boxs/media_boxs3d/media_box3d_us  
 
 
-* _**source_Origin**_
-* _**Source_Value**_
-* _**Target_Width**_
-* _**Target_Height**_
-* _**Target_OriginX**_
-* _**Target_OriginY**_
-* _**Target_TopLeftX**_
-* _**Target_TopLeftY**_
-* _**Target_TopRightX**_
-* _**Target_TopRightY**_
-* _**Target_BottomLeftX**_
-* _**Target_BottomLeftY**_
-* _**Target_Maximize**_
+***
+
+
+# EXEMPLE
+
