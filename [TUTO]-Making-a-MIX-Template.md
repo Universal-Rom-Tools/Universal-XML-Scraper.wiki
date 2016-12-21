@@ -180,7 +180,7 @@ This is some function you can use :
  3- _**Merge**_ : Merge the 2 last Elements. Exemple if you want to put transparancyZone on 2 (or more) Elements at the same time.   
 
 >\<Element>  
->\<Name>fanartFusTEMP\</Name>  
+>\<Name>MergeTEMP\</Name>  
 >\<Source_Type>GDI_Function\</Source_Type>  
 >\<Source_Function>Merge\</Source_Function>  
 >\</Element>  
@@ -257,3 +257,68 @@ Exemple :
 
 # EXEMPLE
 
+ 1- Screenshot in the Center Up part :  
+
+Coming from the Game API, The screenshot take 90% width and 85% height of the finale picture.  
+Position is CENTER / UP and it's maximized to keep the ratio.  
+
+>\<Element>
+>\<Name>screenTEMP\</Name>
+>\<Source_Type>XML_Value\</Source_Type>
+>\<source_Origin>Game\</source_Origin>
+>\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>
+>\<Target_Width>%0.9\</Target_Width>
+>\<Target_Height>%0.85\</Target_Height>
+>\<Target_TopLeftX>CENTER\</Target_TopLeftX> 
+>\<Target_TopLeftY>UP\</Target_TopLeftY> 
+>\<Target_Maximize>Yes\</Target_Maximize> 
+>\</Element>
+
+It's this screenshot : 
+PIC 4-Screenshot exemple.png
+
+ 2- Snow background when no screenshot found.
+
+It's one method, I put the "snow" effect first, and add over it the screenshot.  
+I also can change the order and put the same name to both Element. So when Screenshot not found, it put the "snow" effect.  
+
+Both are deformed to match the TV Screen.  
+
+>\<Element>
+>\<Name>screenfixeTEMP\</Name>
+>\<Source_Type>Fixe_Value\</Source_Type>
+>\<Source_Value>neige.png\</Source_Value>
+>\<Target_Width>%0.588\</Target_Width>
+>\<Target_Height>%0.500\</Target_Height>
+>\<Target_TopLeftX>%0.147\</Target_TopLeftX> 
+>\<Target_TopLeftY>%0.375\</Target_TopLeftY> 
+>\<Target_TopRightX>%0.5\</Target_TopRightX> 
+>\<Target_TopRightY>%0.345\</Target_TopRightY> 
+>\<Target_BottomLeftX>%0.191\</Target_BottomLeftX> 
+>\<Target_BottomLeftY>%0.658\</Target_BottomLeftY> 
+>\</Element>
+>\<Element>
+>\<Name>screenTEMP\</Name>
+>\<Source_Type>XML_Value\</Source_Type>
+>\<source_Origin>Game\</source_Origin>
+>\<Source_Value>Data/jeu/medias/media_screenshot\</Source_Value>
+>\<Target_Width>%0.588\</Target_Width>
+>\<Target_Height>%0.500\</Target_Height>
+>\<Target_TopLeftX>%0.147\</Target_TopLeftX> 
+>\<Target_TopLeftY>%0.375\</Target_TopLeftY> 
+>\<Target_TopRightX>%0.5\</Target_TopRightX> 
+>\<Target_TopRightY>%0.345\</Target_TopRightY> 
+>\<Target_BottomLeftX>%0.191\</Target_BottomLeftX> 
+>\<Target_BottomLeftY>%0.658\</Target_BottomLeftY>
+>\</Element>
+
+This is with no screenshot : 
+PIC 5-Snow_exemple.png
+
+This is with the screenshot : 
+PIC 6-Snow_exemple.png
+
+***
+
+Don't hesitate to contact me to add your Mix Template to the repository or to ask some advice.
+Use github issue or contact me on the [IRC Channel](https://kiwiirc.com/client/irc.freenode.net/?theme=basic#screenzone)
