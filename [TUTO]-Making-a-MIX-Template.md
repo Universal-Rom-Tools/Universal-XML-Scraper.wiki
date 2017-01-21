@@ -151,6 +151,7 @@ It can be :
  1- _**Fixe_Value**_ : simply a predefined picture you put in the Template ZIP.  
  2- _**XML_Value**_ : a dynamique picture comming from the scrape  
  3- _**GDI_Function**_ : a function (see Source_Function part)  
+ 4- _**Text**_ : write Text directly in the picture (see Source_TextType part)  
 
 #### Source_Function  
 
@@ -185,11 +186,20 @@ This is some function you can use :
 >\<Source_Function>Merge\</Source_Function>  
 >\</Element>  
 
+#### Source_TextType  
+
+You can specify here the source of Text  
+ 1- _**XML_Value**_ : to catch some Info from the scrape and put it in the picture (Specified by \<source_Origin> and \<Source_Value> )  
+ 2- _**Fixe**_ : a simple string of text (not yet implemented)  
+
+In both case you can use \<Target_TopLeftX> \<Target_TopLeftY> \<Target_Font> \<Target_FontSize> \<Target_FontStyle> \<Target_FontColor>
+
 #### source_Origin  
 
 Define from wich API request media came from.  
  1- _**Game**_ : Media are from the game (Screenshot, 2D Box,....)  
  2- _**System**_ : Media are from the system (Console picture, Controler, Bezel, Wheels, ...)  
+ 3- _**Genre**_ : Media from the genre list  
 
 #### Source_Value  
 
@@ -214,6 +224,48 @@ It can be a standard value like "300" meening 300px or a relative value like "%0
 Top Left corner ajusted with Target_Origin if needed.  
 It can be a standard value like "300" meening 300px or a relative value like "%0.5" meening 50% of the final picture.  
 You can use "predefined" value like _LEFT_, _RIGHT_, _UP_, _DOWN_, or _CENTER_.  
+
+#### Target_Rotation  
+
+Just rotate or flip the picture with these number :  
+0 - No rotation and no flipping (A 180-degree rotation, a horizontal flip and then a vertical flip)  
+1 - A 90-degree rotation without flipping (A 270-degree rotation, a horizontal flip and then a vertical flip)  
+2 - A 180-degree rotation without flipping (No rotation, a horizontal flip followed by a vertical flip)  
+3 - A 270-degree rotation without flipping (A 90-degree rotation, a horizontal flip and then a vertical flip)  
+4 - No rotation and a horizontal flip (A 180-degree rotation followed by a vertical flip)  
+5 - A 90-degree rotation followed by a horizontal flip (A 270-degree rotation followed by a vertical flip)  
+6 - A 180-degree rotation followed by a horizontal flip (No rotation and a vertical flip)  
+7 - A 270-degree rotation followed by a horizontal flip (A 90-degree rotation followed by a vertical flip)  
+
+>\<Target_Rotation>1\</Target_Rotation>  
+
+#### Target_Font
+
+Simply the Font name (it must be installed on your computer) like 'Arial', 'Times New Rom', ...   
+>\<Target_Font>Arial\</Target_Font>  
+
+#### Target_FontSize  
+
+The font Size like '8', '10', '48',...  
+>\<Target_FontSize>20\</Target_FontSize>  
+
+#### Target_FontStyle 
+
+The number corresponding to the style or an addition of the number to make 2 differents styles :  
+0 - Normal weight or thickness of the typeface  
+1 - Bold typeface  
+2 - Italic typeface  
+4 - Underline  
+8 - Strikethrough  
+
+>\<Target_FontStyle>3\</Target_FontStyle> (Italic + Bold)  
+
+#### Target_FontColor  
+
+The font Color in the format Alpha, Red, Green, Blue in Hexa (starting by '0x'): 
+
+>\<Target_FontColor>0xFFFF0000\</Target_FontColor> (Full Red)  
+>\<Target_FontColor>0x8000FF00\</Target_FontColor> (Green with some transparency)  
 
 #### Target_TopRightX, Target_TopRightY, Target_BottomLeftX and Target_BottomLeftY [Optional]
 
@@ -264,6 +316,11 @@ Exemple :
 * _**controler photo**_ : Data/systeme/medias/media_controleur/media_controleur_%COUNTRY%  
 * And lot's more...  
 
+#### Genre Media
+
+* _**Monochrome picto**_ :  Data/genres/genre[id = %IDGENRE%]/medias/media_pictomonochrome   
+* _**Color picto**_ :  Data/genres/genre[id = %IDGENRE%]/medias/media_pictocouleur (not yet available)   
+* _**Background**_ :  Data/genres/genre[id = %IDGENRE%]/medias/media_background (not yet available)   
 
 ***
 
