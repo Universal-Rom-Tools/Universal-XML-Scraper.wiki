@@ -140,7 +140,7 @@ If there is a screenshot available, no 2D Box were downloaded.
 If no screenshot is available, it try to download the 2D Box.
 It works with 2, 3, or more fallback...
 
->	\<Name>fanartTEMP</Name>
+>	\<Name>fanartTEMP\</Name>
 
 FYI : I always name them with "TEMP" but it's just me... It's not needed ;)
 
