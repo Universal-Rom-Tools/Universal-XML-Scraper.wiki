@@ -11,6 +11,7 @@ Your rom is a good one, comming from TOSEC, NO-INTRO, GOOD_XX, REDUMP,... it's a
 -> 2 solutions :   
  1. UXS generate a _xxx_missing.txt file in your rom directory. Check if there is all the info we need (filename, CRC32, Size, date, MD5) and send the file in the Issue Here :  https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/issues/159  
  2. If the UXS missing file isn't good (it happen on big file, like ISO, CRC is missing for exemple) you can use F-CRC Calculator : http://ffulgore.free.fr/site/f-crc/us/download.htm  
-Open it, drag and drop your roms, don't forget to check MD5 AND CRC Checkbox. Then calculate an send the file in the Issue Here : https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/issues/159  
+Open it, drag and drop your roms, don't forget to check MD5 AND CRC Checkbox. Then calculate an send **the file** to the Issue Here : https://github.com/Universal-Rom-Tools/Universal-XML-Scraper/issues/159  
+(You can also send us the result of F-CRC using a [pastebin](http://pastebin.com/), but separated by system! The format is very important!)
 
 As soon as we can we will add them. Thank you.
